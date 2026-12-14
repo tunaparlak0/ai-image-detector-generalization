@@ -1,0 +1,14 @@
+# Tested on Google Colab (T4 GPU, December 2026) with torch 2.14.1+cu130, timm 1.0.31, numpy 2.4.6
+torch
+timm
+diffusers
+transformers
+accelerate
+huggingface_hub
+kagglehub
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+tqdm
