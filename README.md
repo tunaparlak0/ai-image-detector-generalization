@@ -60,6 +60,7 @@ The score distributions show the two sides of the failure. ROC-AUC stays around 
 | `ai_image_detection.ipynb` | The full notebook with all outputs: dataset, models, training, evaluation, generalization experiment, discussion |
 | `figures/` | Figures used in this README, exported from the notebook |
 | `requirements.txt` | Python dependencies |
+| `LICENSE` | Copyright notice: all rights reserved |
 
 ## Limitations
 
@@ -73,6 +74,10 @@ The experiments use 32 × 32 images and a single unseen generator, and each conf
 ## Authors
 
 Tuna Parlak · İbrahim Yılmaz · Arda Timuçin Acar. Deep Learning course project, December 2026.
+
+## License
+
+Copyright © 2026 Tuna Parlak, İbrahim Yılmaz, Arda Timuçin Acar. **All rights reserved.** The repository is public for viewing only; no part of it may be used, copied, modified or distributed without our prior written permission. See [LICENSE](LICENSE).
 
 ## Main references
 

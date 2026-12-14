@@ -1,0 +1,15 @@
+Copyright (c) 2026 Tuna Parlak, İbrahim Yılmaz, Arda Timuçin Acar
+All rights reserved.
+
+This repository is publicly visible for viewing purposes only. No license is
+granted to use, copy, modify, merge, publish, distribute, sublicense or sell
+any part of its contents (including the source code, the notebook, the text
+and the figures), in whole or in part, without the prior written permission
+of the copyright holders.
+
+Viewing this repository and forking it on GitHub are permitted only to the
+extent required by the GitHub Terms of Service.
+
+Third-party software, datasets and models used by this project (for example
+PyTorch, timm, diffusers, the CIFAKE dataset and SD-Turbo) are not covered by
+this notice and remain subject to their own licenses and terms.
