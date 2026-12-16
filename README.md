@@ -68,8 +68,12 @@ The experiments use 32 × 32 images and a single unseen generator, and each conf
 
 ## Data and model terms
 
-- CIFAKE is **not** included in this repository. It is downloaded from Kaggle and is subject to its own terms.
-- The SD-Turbo images are generated at run time and are **not** included. SD-Turbo is released by Stability AI under its own license; see the [model card](https://huggingface.co/stabilityai/sd-turbo).
+The license of this repository covers only our own code and content. The third-party material below is not covered by it and remains under the terms of its original publishers.
+
+- **CIFAKE** is **not** included in this repository. It is downloaded from [Kaggle](https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images) and is subject to its own terms. Its real images come from [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) (Krizhevsky, 2009).
+- **SD-Turbo:** the SD-Turbo images are generated at run time and are **not** included. SD-Turbo is released by Stability AI under its own license; see the [model card](https://huggingface.co/stabilityai/sd-turbo).
+- **Pretrained weights:** the ViT-Small/16 weights (`vit_small_patch16_224.augreg_in21k_ft_in1k`) are downloaded through [timm](https://github.com/huggingface/pytorch-image-models) at run time and are not included.
+- **Images in figures and outputs:** CIFAKE and SD-Turbo images shown in `figures/` (for example `generated_examples.png`) and in the notebook outputs stay under the terms of their original sources.
 
 ## Authors
 
